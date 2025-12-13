@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Large data / outputs
+images/
+viz/
+eth3d_params/
+*.ply
+*.png
+*.jpg
+
+# Virtual env
+venv/
+.env/
