@@ -13,5 +13,5 @@ This project builds on well-established methods in multi-view geometry and featu
 - Scikit-learn NearestNeighbors (Statistical Outlier Removal):
   https://scikit-learn.org/
 
-## Link to the PPT, Presentation Video, and Visualization file is available here:
+## Link to the PPT, Presentation Video, and Visualization folder is available here:
 https://drive.google.com/drive/folders/1Yc093UxSLNy9Za9JMvarWSSSuy8PHz6I?usp=drive_link
