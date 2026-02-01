@@ -1,4 +1,4 @@
-# CSCI5561_FinalProject
+# CSCI5561_FinalProject (Vision-Based 3D Perception Pipeline (Monocular) )
 
 ## References
 
